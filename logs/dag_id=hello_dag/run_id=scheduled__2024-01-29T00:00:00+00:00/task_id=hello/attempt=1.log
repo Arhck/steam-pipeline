@@ -1,0 +1,15 @@
+[2026-04-09T22:25:49.565+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: hello_dag.hello scheduled__2024-01-29T00:00:00+00:00 [queued]>
+[2026-04-09T22:25:49.571+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: hello_dag.hello scheduled__2024-01-29T00:00:00+00:00 [queued]>
+[2026-04-09T22:25:49.572+0000] {taskinstance.py:2171} INFO - Starting attempt 1 of 1
+[2026-04-09T22:25:49.582+0000] {taskinstance.py:2192} INFO - Executing <Task(PythonOperator): hello> on 2024-01-29 00:00:00+00:00
+[2026-04-09T22:25:49.585+0000] {standard_task_runner.py:60} INFO - Started process 240 to run task
+[2026-04-09T22:25:49.588+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'hello_dag', 'hello', 'scheduled__2024-01-29T00:00:00+00:00', '--job-id', '33', '--raw', '--subdir', 'DAGS_FOLDER/hello_dag.py', '--cfg-path', '/tmp/tmpz9gd8osr']
+[2026-04-09T22:25:49.590+0000] {standard_task_runner.py:88} INFO - Job 33: Subtask hello
+[2026-04-09T22:25:49.600+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.11/site-packages/***/settings.py:195 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2026-04-09T22:25:49.629+0000] {task_command.py:423} INFO - Running <TaskInstance: hello_dag.hello scheduled__2024-01-29T00:00:00+00:00 [running]> on host 06046b37aee8
+[2026-04-09T22:25:49.648+0000] {local_task_job_runner.py:121} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-09T22:25:49.650+0000] {process_utils.py:131} INFO - Sending 15 to group 240. PIDs of all processes in the group: [240]
+[2026-04-09T22:25:49.650+0000] {process_utils.py:86} INFO - Sending the signal 15 to group 240
+[2026-04-09T22:25:49.657+0000] {process_utils.py:79} INFO - Process psutil.Process(pid=240, status='terminated', exitcode=<Negsignal.SIGTERM: -15>, started='22:25:49') (240) terminated with exit code -15
+[2026-04-09T22:25:49.657+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 143
+[2026-04-09T22:25:49.669+0000] {taskinstance.py:3281} INFO - 0 downstream tasks scheduled from follow-on schedule check
