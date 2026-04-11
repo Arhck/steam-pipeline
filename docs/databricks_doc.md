@@ -21,10 +21,12 @@ O objetivo foi garantir que o ambiente está corretamente configurado para proce
 * Acesso ao workspace
 * Criação de cluster
 
-### ✔️ Configuração do Cluster
 
-* Runtime: Databricks Runtime padrão (Spark)
-* Status: **Running (ativo)**
+## 📍 Compute Details
+
+- Compute Type: Serverless
+- Runtime: Managed by Databricks
+- Cluster Management: Automatic (no manual control)
 
 ---
 
@@ -132,16 +134,3 @@ Durante os testes, foram validados conceitos fundamentais do Spark:
 
 ---
 
-## ✅ Conclusão
-
-O ambiente Databricks foi configurado com sucesso e está funcional para execução de workloads em PySpark.
-As operações realizadas confirmam que o cluster está ativo e apto para processamento distribuído de dados.
-
----
-
-## 🚀 Próximos Passos
-
-* Persistência de dados (write/read)
-* Integração com fontes externas
-* Pipeline de dados completo (ETL)
-* Otimizações de performance em Spark
